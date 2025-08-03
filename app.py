@@ -130,7 +130,7 @@ def dashboard():
         });
         </script>"""
     else:
-        return render_template("dashboard.html")
+        return render_template("dashboard.html"
 
 
 @app.route("/logout")
@@ -149,4 +149,5 @@ def admin():
 
 
 if __name__ == "__main__":
+
     app.run(debug=True)
